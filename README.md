@@ -2,15 +2,15 @@
 
 # Магазин FunPay в Telegram
 
-**[<kbd>Скачать CXH FP v1.1.14</kbd>](https://github.com/exfador/cxh-fp/releases/download/v1.1.14/cxh-fp.zip)** · [<kbd>Установка</kbd>](#-установка) · [<kbd>Плагины</kbd>](#-плагины) · [<kbd>Резервные копии</kbd>](#-ваши-данные-и-резервные-копии) · [<kbd>Помощь</kbd>](#-помощь)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-skachat-cxh-fp-v1-1-14-42ed.svg" alt="Скачать CXH FP v1.1.14" align="middle">](https://github.com/exfador/cxh-fp/releases/download/v1.1.14/cxh-fp.zip) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-46a6.svg" alt="Установка" align="middle">](#-установка) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-plaginy-5f6d.svg" alt="Плагины" align="middle">](#-плагины) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-rezervnye-kopii-8152.svg" alt="Резервные копии" align="middle">](#-ваши-данные-и-резервные-копии) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-pomosch-d592.svg" alt="Помощь" align="middle">](#-помощь)
 
 Покупатель оплатил заказ. CXH FP присылает уведомление, открывает переписку и показывает детали сделки. Товар можно выдать вручную или настроить автоматическую выдачу для конкретного лота.
 
 ## Где будете работать?
 
-- **На компьютере** — выберите [<kbd>Windows</kbd>](#-windows), [<kbd>Linux</kbd>](#-linux) или [<kbd>macOS</kbd>](#-macos).
-- **На сервере** — откройте [<kbd>установщик для Ubuntu</kbd>](https://github.com/exfador/install-cxh-fp) или [<kbd>инструкцию для Docker</kbd>](#-docker).
-- **На сайте FunPay** — для работы в браузере есть [<kbd>расширение COXERHUB Tools</kbd>](https://github.com/exfador/coxerhub-tools).
+- **На компьютере** — выберите [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-windows-2c0a.svg" alt="Windows" align="middle">](#-windows), [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-linux-2336.svg" alt="Linux" align="middle">](#-linux) или [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-macos-925f.svg" alt="macOS" align="middle">](#-macos).
+- **На сервере** — откройте [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ustanovschik-dlya-ubuntu-60d9.svg" alt="установщик для Ubuntu" align="middle">](https://github.com/exfador/install-cxh-fp) или [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-instruktsiyu-dlya-docker-e6b3.svg" alt="инструкцию для Docker" align="middle">](#-docker).
+- **На сайте FunPay** — для работы в браузере есть [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-tools-679e.svg" alt="COXERHUB Tools" align="middle">](https://github.com/exfador/coxerhub-tools).
 
 После запуска отправьте боту `/start` или `/menu`. Настройки, плагины и файлы товаров остаются на вашем компьютере или сервере.
 
@@ -21,7 +21,7 @@
 
 **Заказы снова загружаются, если FunPay прислал неполные данные фильтра игр.** Бот пропускает отсутствующие или повреждённые данные о разделах и продолжает читать страницу «Мои продажи». Исправление действует при обновлении списка, обработке новых заказов и проверке напоминаний по оплаченным заказам.
 
-[<kbd>📦 Скачать CXH FP v1.1.14</kbd>](https://github.com/exfador/cxh-fp/releases/download/v1.1.14/cxh-fp.zip) · [<kbd>Описание релиза</kbd>](https://github.com/exfador/cxh-fp/releases/tag/v1.1.14)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-skachat-cxh-fp-v1-1-14-42ed.svg" alt="Скачать CXH FP v1.1.14" align="middle">](https://github.com/exfador/cxh-fp/releases/download/v1.1.14/cxh-fp.zip) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-opisanie-reliza-d6fd.svg" alt="Описание релиза" align="middle">](https://github.com/exfador/cxh-fp/releases/tag/v1.1.14)
 
 ### Как обновиться с v1.1.13
 
@@ -29,7 +29,7 @@
 2. Нажмите **«Обновить и перезапустить»**. Бот проверит подпись и контрольные суммы, установит обновление и перезапустится.
 3. Дождитесь сообщения о завершении. Настройки, товары и плагины сохраняются.
 
-Для чистой установки используйте [<kbd>обычную инструкцию</kbd>](#-установка). Для Docker пересоберите образ из распакованного кода, сохранив текущие тома.
+Для чистой установки используйте [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-obychnuyu-instruktsiyu-e880.svg" alt="обычную инструкцию" align="middle">](#-установка). Для Docker пересоберите образ из распакованного кода, сохранив текущие тома.
 
 </details>
 
@@ -63,13 +63,13 @@
 
 ## 🚀 Установка
 
-Понадобятся **Python 3.11**, ваш `golden_key` FunPay и токен бота из [<kbd>@BotFather</kbd>](https://t.me/BotFather). Создайте бота с именем **CXH FP** и username, который начинается с `coxerhubfp` и заканчивается на `bot`, например `coxerhubfp_shop_bot`. Токен и ключ вводятся скрыто; отправлять их в чужие чаты не нужно.
+Понадобятся **Python 3.11**, ваш `golden_key` FunPay и токен бота из [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-botfather-b52b.svg" alt="@BotFather" align="middle">](https://t.me/BotFather). Создайте бота с именем **CXH FP** и username, который начинается с `coxerhubfp` и заканчивается на `bot`, например `coxerhubfp_shop_bot`. Токен и ключ вводятся скрыто; отправлять их в чужие чаты не нужно.
 
-Скачайте архив из [<kbd>релизов</kbd>](https://github.com/exfador/cxh-fp/releases/tag/v1.1.14) и распакуйте в отдельную папку. Мастер сначала предлагает язык, готовит окружение и проверяет введённые настройки. При обычном запуске пакеты заново не устанавливаются.
+Скачайте архив из [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-relizov-bd73.svg" alt="релизов" align="middle">](https://github.com/exfador/cxh-fp/releases/tag/v1.1.14) и распакуйте в отдельную папку. Мастер сначала предлагает язык, готовит окружение и проверяет введённые настройки. При обычном запуске пакеты заново не устанавливаются.
 
 ### 🪟 Windows
 
-1. Установите Python 3.11 с сайта [<kbd>python.org</kbd>](https://www.python.org/downloads/) и отметьте **Add Python to PATH**.
+1. Установите Python 3.11 с сайта [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-python-org-9f93.svg" alt="python.org" align="middle">](https://www.python.org/downloads/) и отметьте **Add Python to PATH**.
 2. Запустите **Setup.bat**, выберите язык и заполните настройки.
 3. Запускайте бот через **Start.bat**.
 
@@ -84,7 +84,7 @@ python3.11 setup.py
 python3.11 start.py
 ```
 
-Для постоянной работы есть шаблон `coxerhub-bot@.service`. Настройте пути в нём под свою установку и запускайте службу от отдельного пользователя. [<kbd>Шаблон службы</kbd>](coxerhub-bot@.service).
+Для постоянной работы есть шаблон `coxerhub-bot@.service`. Настройте пути в нём под свою установку и запускайте службу от отдельного пользователя. [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-shablon-sluzhby-fa04.svg" alt="Шаблон службы" align="middle">](coxerhub-bot@.service).
 
 ### ⚡ Автоустановка на Ubuntu
 
@@ -96,7 +96,7 @@ curl -fSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/exfador/i
 
 Сначала выберите язык. Установщик проверит подписанный релиз, подготовит Python 3.11 и предложит ввести настройки. Бот работает от пользователя `coxerhub`, файлы находятся в `/opt/cxh-fp`, служба — `cxh-fp`. Системный Python остаётся на месте. Если Python 3.11 ещё нет, первая сборка может занять 10–20 минут; число процессов сборки ограничено памятью сервера.
 
-Повторный запуск сохраняет настройки и установленные плагины. Существующие установки в других папках автоматически не переносятся. Проверить план без установки: `bash cxh-fp.sh --preview --language ru`. [<kbd>Установщик и подробности</kbd>](https://github.com/exfador/install-cxh-fp).
+Повторный запуск сохраняет настройки и установленные плагины. Существующие установки в других папках автоматически не переносятся. Проверить план без установки: `bash cxh-fp.sh --preview --language ru`. [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ob-ustanovschike-fecc.svg" alt="Об установщике" align="middle">](https://github.com/exfador/install-cxh-fp).
 
 ### 🍎 macOS
 
@@ -123,7 +123,7 @@ docker compose up -d
 
 Выбирайте сборку плагина под свою ОС. RAR предварительно перепакуйте в ZIP. Включённые Python-плагины работают с правами бота и имеют доступ к его данным — проверка архива не заменяет проверку исходного кода.
 
-[<kbd>Новости проекта и расширений</kbd>](https://t.me/funpay_coxerhub)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-novosti-cxh-e51f.svg" alt="Новости CXH" align="middle">](https://t.me/funpay_coxerhub)
 
 ## 🔄 Обновления
 
@@ -178,7 +178,7 @@ docker compose up -d
 
 Ссылок в подписи нет: FunPay не любит ссылки на сторонние ресурсы в чатах. Свою подпись можно задать командой `/watermark` или в «Профиль → Подпись сообщений».
 
-Аватар и описание лежат в [<kbd>bot-profile</kbd>](bot-profile/README.md). Замените фотографию или тексты и перезапустите бот.
+Аватар и описание лежат в [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-bot-profile-7278.svg" alt="bot-profile" align="middle">](bot-profile/README.md). Замените фотографию или тексты и перезапустите бот.
 
 ### Ответы после завершения заказа
 
@@ -186,12 +186,12 @@ docker compose up -d
 
 ## 🛠 Исходники и проверки
 
-[<kbd>Точка входа</kbd>](main.py) · [<kbd>Шаблон systemd</kbd>](coxerhub-bot@.service) · [<kbd>Состав проекта и авторство</kbd>](NOTICE)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-tochka-vhoda-b0df.svg" alt="Точка входа" align="middle">](main.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-shablon-systemd-3cf2.svg" alt="Шаблон systemd" align="middle">](coxerhub-bot@.service) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-avtory-i-komponenty-5f6f.svg" alt="Авторы и компоненты" align="middle">](NOTICE)
 
 Бот проверяет подпись релиза и контрольные суммы перед обновлением. Макеты и инструменты подготовки релизов хранятся в рабочей копии разработчика.
 
 ## 💬 Помощь
 
-[<kbd>Канал проекта</kbd>](https://t.me/funpay_coxerhub) · [<kbd>COXERHUB</kbd>](https://t.me/coxerhub)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-kanal-proekta-56a5.svg" alt="Канал проекта" align="middle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-coxerhub-94de.svg" alt="COXERHUB" align="middle">](https://t.me/coxerhub)
 
-Для воспроизводимой ошибки откройте [<kbd>Issue</kbd>](https://github.com/exfador/cxh-fp/issues). Укажите ОС, версию и шаги; не прикладывайте конфигурацию, пароли и товарные файлы.
+Для воспроизводимой ошибки откройте [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-issue-ef3a.svg" alt="Issue" align="middle">](https://github.com/exfador/cxh-fp/issues). Укажите ОС, версию и шаги; не прикладывайте конфигурацию, пароли и товарные файлы.
