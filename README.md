@@ -88,7 +88,7 @@ python3.11 start.py
 
 ### ⚡ Автоустановка на Ubuntu
 
-Для Ubuntu **20.04 / 22.04 / 24.04 LTS**, x86_64 и ARM64:
+Для Ubuntu **20.04 / 22.04 / 24.04 LTS**, x86-64 и ARM64:
 
 ```sh
 curl -fSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/exfador/install-cxh-fp/refs/heads/main/install_cxh_fp.sh -o cxh-fp.sh && sudo bash cxh-fp.sh
@@ -123,7 +123,7 @@ docker compose up -d
 
 Выбирайте сборку плагина под свою ОС. RAR предварительно перепакуйте в ZIP. Включённые Python-плагины работают с правами бота и имеют доступ к его данным — проверка архива не заменяет проверку исходного кода.
 
-Новости проекта и расширений: [@funpay_coxerhub](https://t.me/funpay_coxerhub).
+[Новости проекта и расширений](https://t.me/funpay_coxerhub)
 
 ## 🔄 Обновления
 
