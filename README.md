@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="bot-profile/avatar.jpg" width="220" alt="Белая лиса — CXH FP">
+  <img src="bot-profile/avatar.jpg" width="150" alt="Белая лиса — CXH FP">
 </p>
 
-<h1 align="center">🦊 CXH FP</h1>
-<p align="center"><b>Ваш магазин FunPay — в Telegram.</b><br>Заказы, покупатели, цены и выдача. Всё через кнопки.</p>
+<h1 align="center">CXH FP · Telegram-бот для FunPay</h1>
+<p align="center">Отвечайте покупателям, меняйте цены и выдавайте товары прямо из чата.<br>Бот работает на вашем компьютере или сервере.</p>
 
 <p align="center">
   <a href="https://github.com/exfador/cxh-fp/releases/tag/v1.1.14"><img src="https://img.shields.io/badge/version-1.1.14-32d2bd?style=flat-square" alt="Версия 1.1.14"></a>
@@ -20,6 +20,12 @@
 </p>
 
 ---
+
+**С чего начать**
+
+- Для своего компьютера выберите [систему и способ запуска](#-установка).
+- Для сервера с Ubuntu есть [отдельный установщик](https://github.com/exfador/install-cxh-fp).
+- Чтобы работать прямо на сайте FunPay, откройте [расширение COXERHUB Tools](https://github.com/exfador/coxerhub-tools).
 
 ## 🧾 Что нового в v1.1.14
 
