@@ -8,9 +8,14 @@
 
 ## Где будете работать?
 
-- **На компьютере** — выберите [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-windows-2c0a.svg" alt="Windows" align="absmiddle">](#-windows), [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-linux-2336.svg" alt="Linux" align="absmiddle">](#-linux) или [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-macos-925f.svg" alt="macOS" align="absmiddle">](#-macos).
-- **На сервере** — откройте [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ustanovschik-dlya-ubuntu-60d9.svg" alt="установщик для Ubuntu" align="absmiddle">](https://github.com/exfador/install-cxh-fp) или [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-instruktsiyu-dlya-docker-e6b3.svg" alt="инструкцию для Docker" align="absmiddle">](#-docker).
-- **На сайте FunPay** — для работы в браузере есть [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-tools-679e.svg" alt="COXERHUB Tools" align="absmiddle">](https://github.com/exfador/coxerhub-tools).
+**На компьютере**<br>
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-windows-2c0a.svg" alt="Windows" align="absmiddle">](#-windows) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-linux-2336.svg" alt="Linux" align="absmiddle">](#-linux) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-macos-925f.svg" alt="macOS" align="absmiddle">](#-macos)
+
+**На сервере**<br>
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-ustanovschik-dlya-ubuntu-60d9.svg" alt="установщик для Ubuntu" align="absmiddle">](https://github.com/exfador/install-cxh-fp) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-instruktsiyu-dlya-docker-e6b3.svg" alt="инструкцию для Docker" align="absmiddle">](#-docker)
+
+**На сайте FunPay**<br>
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-tools-679e.svg" alt="COXERHUB Tools" align="absmiddle">](https://github.com/exfador/coxerhub-tools)
 
 После запуска отправьте боту `/start` или `/menu`. Настройки, плагины и файлы товаров остаются на вашем компьютере или сервере.
 
